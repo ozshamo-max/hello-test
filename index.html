@@ -1,8 +1,28 @@
 ﻿<!DOCTYPE html>
 <html>
-<head><title>Oz Test</title></head>
+<head>
+<title>Oz Test</title>
+<style>
+  body {
+    background-color: blue;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 50px;
+  }
+</style>
+</head>
 <body>
 <h1>🚀 זה עובד!</h1>
 <p>הפרויקט הראשון של Oz חי באינטרנט</p>
+<p id="clock" style="font-size: 2em;"></p>
+<script>
+  function updateClock() {
+    const now = new Date();
+    document.getElementById('clock').textContent = now.toLocaleTimeString('he-IL');
+  }
+  updateClock();
+  setInterval(updateClock, 1000);
+</script>
 </body>
 </html>
